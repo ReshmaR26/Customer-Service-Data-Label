@@ -1,0 +1,51 @@
+ID,Customer Feedback / Query,Sentiment,Label/Category,Priority
+1,My package arrived two days late and the box was crushed.,Negative,Shipping/Delivery,High
+2,How do I reset my password? I’ve tried three times.,Neutral,Account Access,Medium
+3,The new UI is so much faster than the old one. Love it!,Positive,Product Feedback,Low
+4,I was charged twice for my subscription this month.,Negative,Billing/Payment,High
+5,Does this software support integration with Slack?,Neutral,Feature Inquiry,Low
+6,I want to cancel my account immediately.,Negative,Churn/Retention,High
+7,The delivery driver was very polite and helpful.,Positive,Shipping/Delivery,Low
+8,Your website keeps crashing whenever I hit 'Checkout'.,Negative,Technical Bug,High
+9,Where can I find the sizing chart for the winter coats?,Neutral,Product Inquiry,Medium
+10,I’m still waiting for my refund from three weeks ago.,Negative,Billing/Payment,High
+11,Can I change my shipping address after the order is placed?,Neutral,Shipping/Delivery,Medium
+12,This is the best customer service I've ever had!,Positive,General Praise,Low
+13,The mobile app is missing the dark mode feature.,Neutral,Feature Request,Low
+14,My discount code isn't working at the checkout screen.,Negative,Billing/Payment,Medium
+15,Is there a physical store located in Chicago?,Neutral,General Inquiry,Low
+16,The fabric feels much cheaper than it looked online.,Negative,Product Feedback,Medium
+17,Can you explain the difference between the Pro and Basic plans?,Neutral,Sales/Pricing,Medium
+18,My order was missing one of the three items I purchased.,Negative,Shipping/Delivery,High
+19,I love the new color options you added this season!,Positive,Product Feedback,Low
+20,The instructions in the manual are very confusing.,Negative,Product Feedback,Medium
+21,Stop sending me marketing emails every single day.,Negative,Communication,Medium
+22,Is this product safe for toddlers under 3 years old?,Neutral,Safety/Compliance,High
+23,Your chat bot is useless and doesn't understand me.,Negative,Technical Bug,Medium
+24,I'd like to upgrade my plan to the Enterprise version.,Positive,Sales/Pricing,Medium
+25,Why is there no international shipping to Australia?,Neutral,Shipping/Delivery,Low
+26,The battery life only lasts 2 hours instead of 8.,Negative,Product Feedback,High
+27,I need a copy of my invoice for tax purposes.,Neutral,Billing/Payment,Low
+28,"You guys are doing an amazing job, keep it up!",Positive,General Praise,Low
+29,My account was suspended for no reason. Help!,Negative,Account Access,High
+30,Can I use a PayPal account for monthly payments?,Neutral,Billing/Payment,Low
+31,The screen has a dead pixel right in the center.,Negative,Technical Bug,High
+32,Do you offer any student or military discounts?,Neutral,Sales/Pricing,Low
+33,I can't find the 'Delete' button in my profile settings.,Neutral,Account Access,Medium
+34,The package was left in the rain and the item is ruined.,Negative,Shipping/Delivery,High
+35,Thank you for resolving my issue so quickly!,Positive,General Praise,Low
+36,The software is lagging significantly since the last update.,Negative,Technical Bug,High
+37,Is this item back in stock anytime soon?,Neutral,Product Inquiry,Medium
+38,I want to change my email address associated with the account.,Neutral,Account Access,Low
+39,The price is way too high for the quality provided.,Negative,Sales/Pricing,Medium
+40,Does this come with a warranty?,Neutral,Product Inquiry,Low
+41,"I received the wrong color; I ordered blue, not red.",Negative,Shipping/Delivery,High
+42,"Your FAQ page is very helpful, found what I needed!",Positive,General Praise,Low
+43,The video tutorial link is broken.,Negative,Technical Bug,Medium
+44,How do I export my data to an Excel file?,Neutral,Feature Inquiry,Medium
+45,The shoes are very comfortable and fit perfectly.,Positive,Product Feedback,Low
+46,I’m being charged for a service I never signed up for.,Negative,Billing/Payment,High
+47,Is the packaging recyclable?,Neutral,Product Inquiry,Low
+48,The wait time on the phone was over 45 minutes.,Negative,General Feedback,Medium
+49,Can I schedule a demo with a sales representative?,Neutral,Sales/Pricing,Medium
+50,My tracking number says 'not found' on the website.,Negative,Shipping/Delivery,High
